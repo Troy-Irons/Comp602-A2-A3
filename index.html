@@ -3,38 +3,293 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Comp602</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,400;0,700;0,900;1,900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="app.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <ul class="navbar-nav">
-                <li><a class="navbar-brand" href="#">TempVM</a></li>
-            </ul>
-            <ul class="nav justify-content-end">
-                <li><a href="">Pricing</a></li>
-                <li class="btn btn-primary"><a href="">Login</a></li>
-            </ul>
+     <header>
+        <div class="signUp">
+            <p>Now in beta - <a href="#contact">sign up for early access</a></p>
+        </div>
+        <nav class="Nav navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <ul class="navbar-nav">
+                    <li><a class="navbar-brand" href="#"><i class="bi bi-cloud"> </i>TempVM</a></li>
+                </ul>
+                <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#expand">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="expand">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#about">About us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#price">Pricing</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
+    <div class="bg">
+        <i class="bi bi-moon"></i>
+    </div>
     <main>
-        <div class="heroMain">
-            <h1>Temporary Cloud  <br>VMs<br> Made Simple</h1>
-            <p>Deploy temporary virtual machines with auto-termination. <br>Perfect for development, testing, and short-term workloads.</p>
-            <div>
-                <button class="btn btn-primary">Start building</button>
-                <button class="btn btn-outline-secondary">View Pricing</button>
+        <!-- HOME -->
+        <section class="home">
+            <h2 class="page">Home</h2>
+            <h1>Temporary Cloud <br>VMs <br><span class="gradient">Made Simple</span></h1>
+            <p class="homeIntro">Deploy temporary virtual machines with auto-termination. Perfect for development, testing, and short-term workloads.</p>
+            <div class="homebtn hidden">
+                <a href="#about" type="button" class="btn btn-primary">About us</a>
+                <a type="button" class="btn btn-outline-light" href="#price">View prices</a>
+            </div>
+
+            <!-- Terminal -->
+            <div class="terminalWrap hidden">
+                <div class="bootTime">Boots in &lt;5s</div>
+                <div>
+                    <div class="terminalTitleBar">
+                        <div class="titleDots">
+                            <div class="dots"></div>
+                            <div class="dots"></div>
+                            <div class="dots"></div>
+                        </div>
+                        <p>Dashboard</p>
+                        <p>Live</p>
+                    </div>
+                    <div class="terminal">
+                        <div class="statusRow">
+                            <div class="status">
+                                <h1>3</h1>
+                                <P>Running</P>
+                            </div>
+                            <div class="status">
+                                <h1>6</h1>
+                                <P>vCPUs</P>
+                            </div>
+                            <div class="status">
+                                <h1>$0.30</h1>
+                                <P>/hr</P>
+                            </div>
+                            <div class="status">
+                                <h1>99.9%</h1>
+                                <P>Uptime</P>
+                            </div>
+                        </div>
+                        <div class="instanceColumn">
+                            <div class="instance">
+                                <div class="rightSide">
+                                    <span><i class="bi bi-hdd-stack"></i></span>
+                                    <h1>api-server-01</h1>
+                                </div>
+                                <div class="rightSide">
+                                    <p>10.0.0.1</p>
+                                    <span class="activity">running</span>
+                                </div>
+                            </div>
+                            <div class="instance">
+                                <div class="rightSide">
+                                    <span><i class="bi bi-hdd-stack"></i></span>
+                                    <h1>api-server-02</h1>
+                                </div>
+                                <div class="rightSide">
+                                    <p>10.0.0.2</p>
+                                    <span class="activity">running</span>
+                                </div>
+                            </div>
+                            <div class="instance">
+                                <div class="rightSide">
+                                    <span><i class="bi bi-hdd-stack"></i></span>
+                                    <h1>api-server-03</h1>
+                                </div>
+                                <div class="rightSide">
+                                    <p>10.0.0.3</p>
+                                    <span class="activity">running</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about">
+            <h2 class="page" id="about">About us</h2>
+            <h1>Built by developers, for developers</h1>
+            <p class="about-intro">NimbusVM was born out of frustration with over-engineered cloud platforms. We believe spinning up a VM should be as easy as ordering a coffee, fast, simple, and without commitment.</p>
+            <div class="container">
+                <div class="aboutCon ">
+                    <div class="aboutBox hidden">
+                        <i class="bi bi-rocket-takeoff-fill"></i>
+                        <h3>Our Mission</h3>
+                        <p>Make temporary cloud infrastructure accessible to every developer. No complex billing, no vendor lock-in, no surprises.</p>
+                    </div>
+                    <div class="aboutBox hidden">
+                        <i class="bi bi-shield"></i>
+                        <h3>Our Values</h3>
+                        <p>Transparency in pricing, reliability in infrastructure, and simplicity in design. We believe less is more.</p>
+                    </div>
+                    <div class="aboutBox hidden">
+                        <i class="bi bi-people-fill"></i>
+                        <h3>Our Team</h3>
+                        <p>A small, passionate team of engineers who've spent years in cloud infrastructure and wanted something better.</p>
+                    </div>
+                </div>
+                <div class="aboutSubCon">
+                    <div class="aboutSubBox hidden">
+                        <h1>10K+</h1>
+                        <p>Instances launched</p>
+                    </div>
+                    <div class="aboutSubBox hidden">
+                        <h1>2K+</h1>
+                        <p>Users</p>
+                    </div>
+                    <div class="aboutSubBox hidden">
+                        <h1>99.9%</h1>
+                        <p>SLA uptime</p>
+                    </div>
+                    <div class="aboutSubBox hidden">
+                        <h1>&lt;5s</h1>
+                        <p>Avg boot time</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING -->
+        <section class="prices">
+            <h2 class="page" id="price">Pricing</h2>
+            <h1>Pay only for what you use</h1>
+            <p class="center">No hidden fees. All instances are billed per hour with auto-termination.</p>
+            <div class="container">
+                <div class="priceCon">
+                    <div class="pricebox hidden">
+                        <div class="priceRow">
+                            <h2>Free</h2>
+                            <p>1 VM | 1 vCPU | 1GB RAM | 20GB SSD | 60 minute limit</p>
+                        </div>
+                        <div>
+                            <h1>$0<span class="per-hour">/hour</span></h1>
+                            <p><i class="bi bi-check"></i> Basic Monitoring</p>
+                            <p><i class="bi bi-check"></i> IPv4 Address</p>
+                            <p><i class="bi bi-x"></i> IPv6 Address</p>
+                            <p><i class="bi bi-check"></i> CLI Access</p>
+                            <p><i class="bi bi-x"></i> SSH Access</p>
+                        </div>
+                        <div class="priceBtn">
+                            <button type="button" class="btn btn-primary">Launch Free</button>
+                        </div>
+                    </div>
+                    <div class="pricebox hidden">
+                        <div class="priceRow">
+                            <h2>Basic</h2>
+                            <p>Unlimited VM | 1 vCPU | 2GB RAM | 40GB SSD</p>
+                        </div>
+                        <div>
+                            <h1>$0.05<span class="per-hour">/hour</span></h1>
+                            <p><i class="bi bi-check"></i> Basic Monitoring</p>
+                            <p><i class="bi bi-check"></i> IPv4 Address</p>
+                            <p><i class="bi bi-x"></i> IPv6 Address</p>
+                            <p><i class="bi bi-check"></i> CLI Access</p>
+                            <p><i class="bi bi-check"></i> SSH Access</p>
+                        </div>
+                        <div class="priceBtn">
+                            <button type="button" class="btn btn-primary">Launch Basic</button>
+                        </div>
+                    </div>
+                    <div class="pricebox hidden">
+                        <div class="priceRow">
+                            <h2>Premium</h2>
+                            <p>Unlimited VM | 2 vCPU | 4GB RAM | 80GB SSD</p>
+                        </div>
+                        <div>
+                            <h1>$0.1<span class="per-hour">/hour</span></h1>
+                            <p><i class="bi bi-check"></i> Basic Monitoring</p>
+                            <p><i class="bi bi-check"></i> IPv4 Address</p>
+                            <p><i class="bi bi-check"></i> IPv6 Address</p>
+                            <p><i class="bi bi-check"></i> CLI Access</p>
+                            <p><i class="bi bi-check"></i> SSH Access</p>
+                        </div>
+                        <div class="priceBtn">
+                            <button type="button" class="btn btn-primary">Launch Premium</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact">
+            <h2 class="page" id="contact">Contact</h2>
+            <h1>Get in touch</h1>
+            <p class="contactIntro">If you have a question, need help or need to report a bug? <br> Then reach out we would love to hear from you!</p>
+            <div class="container">
+                <div class="contactCon">     
+                    <form class="form hidden" action="">
+                        <div class="sendMsg">
+                            <h1>Send a message</h1>
+                            <p>We reply within 24 hours</p>
+                        </div>
+                        <hr>
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name">
+                        <label for="email">Email</label>
+                        <input type="text" id="email" name="email" placeholder="Your Email">
+                        <label for="Message">Message</label>
+                        <input type="text" id="Message" name="Message" placeholder="How can we help?">
+                        <input type="submit" value="Send message">
+                    </form>
+                    <div class="conInfo">
+                        <div class="conInfoBox hidden">
+                            <div class="iconRow">
+                                <i class="bi bi-envelope"></i>
+                                <div class="email">
+                                    <h1>Email us</h1>
+                                    <a href="mailto:tempvm@gmail.com">tempvm@gmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="conInfoBox hidden">
+                            <h1>Follow us</h1>
+                            <div class="social">
+                                <a href="https://www.youtube.com/" target="_blank">
+                                    <i class="bi bi-youtube"></i>
+                                </a>
+                                <a href="https://www.instagram.com/" target="_blank">
+                                    <i class="bi bi-instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer">
+            <h1><i class="bi bi-cloud"> </i>TempVM</h1>
+            <p>Instant, temporary cloud infrastructure for developers. No commitments, no surprises.</p>
+        </div>
+        <div class="siteMap">
+            <div class="links">
+                <p>Learn more</p>
+                <a href="#">Home</a>
+                <a href="#about">About</a>
+                <a href="#price">Pricing</a>
+            </div>
+            <div class="links">
+                <p>Support</p>
+                <a href="#contact">Contact</a>
             </div>
         </div>
-<svg class="nigg" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-brightness-low" viewBox="0 0 16 16">
-  <path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8m.5-9.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0m0 11a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0m5-5a.5.5 0 1 1 0-1 .5.5 0 0 1 0 1m-11 0a.5.5 0 1 1 0-1 .5.5 0 0 1 0 1m9.743-4.036a.5.5 0 1 1-.707-.707.5.5 0 0 1 .707.707m-7.779 7.779a.5.5 0 1 1-.707-.707.5.5 0 0 1 .707.707m7.072 0a.5.5 0 1 1 .707-.707.5.5 0 0 1-.707.707M3.757 4.464a.5.5 0 1 1 .707-.707.5.5 0 0 1-.707.707"/>
-</svg>
-        <div class="modal-overlay">
-
-        </div>
-    </main>
+    </footer>
+    <footer class="rights">
+        <p>© 2026 TempVM. All rights reserved.</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     <script src="script.js"></script>
 </body>
 </html>
